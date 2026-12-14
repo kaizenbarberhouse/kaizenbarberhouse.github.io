@@ -84,3 +84,31 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer b{color:#fff;font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:22px;letter-spacing:3px}
 footer a{color:#fff}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* quiz */
+.quizsec{border-bottom:1px solid var(--line)}
+.quiz{border:1.5px solid var(--ink);padding:26px;max-width:860px;scroll-margin-top:80px}
+.qbar{height:3px;background:var(--line);margin-bottom:16px}.qbar i{display:block;height:100%;background:var(--ink);transition:width .2s}
+.qstep{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--mute);margin:0 0 6px}
+.qtitle{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:clamp(24px,4vw,32px);line-height:1.2;margin:0 0 6px}
+.qhint{color:var(--mute);font-size:15px;margin:0 0 14px}
+.qopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:16px}
+.qopt{text-align:left;background:#fff;border:1.5px solid var(--ink);padding:14px 16px;cursor:pointer;font:inherit;color:var(--ink);min-height:56px}
+.qopt b{display:block;font-size:16px}.qopt small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.qopt:hover,.qopt:focus-visible,.qopt.on{background:var(--ink);color:#fff}.qopt:hover small,.qopt:focus-visible small,.qopt.on small{color:#cfcfcf}
+.qback{background:none;border:0;padding:14px 0 0;font:inherit;font-size:14px;color:var(--mute);cursor:pointer;text-decoration:underline}
+.qres{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:start}
+@media(max-width:720px){.qres{grid-template-columns:1fr}}
+.qres figure{margin:0}.qres figure img{border:1px solid var(--line)}.qres figcaption{font-size:12px;color:var(--mute);margin-top:6px}
+.qfacts{padding-left:18px;margin:6px 0 18px}.qfacts li{margin:4px 0}
+.qalts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
+.qalts img{aspect-ratio:4/5;object-fit:cover;object-position:top;border:1px solid var(--line);width:100%}
+.qalts span{display:block;font-size:14px;font-weight:600;margin-top:4px}
+.qform{border-top:1.5px solid var(--ink);padding-top:16px}
+.qform label{display:block;font-size:13px;margin:10px 0 0}
+.qform input[type=text],.qform input:not([type]),.qform input[type=tel]{display:block;width:100%;border:1.5px solid var(--ink);padding:12px;font:inherit;font-size:16px;margin-top:5px;border-radius:0}
+.qform .hp{position:absolute;left:-9999px}
+.qcheck{display:flex!important;gap:10px;align-items:flex-start;line-height:1.45}.qcheck input{width:18px;height:18px;margin-top:2px;accent-color:#000;flex:none}
+.qform .btn{margin-top:14px;width:100%;text-align:center;cursor:pointer;font-family:inherit}
+.qerr{color:#b00020;font-size:14px;min-height:1em;margin:8px 0 0}.qor{font-size:14px;color:var(--mute);margin:6px 0 0}
+.qlead{margin:0 0 6px}.qdone{font-size:18px;margin:6px 0 14px}
