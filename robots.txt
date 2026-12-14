@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kaizenbarberhouse.github.io/sitemap.xml
